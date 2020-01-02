@@ -1,0 +1,5 @@
+![hist_ex5_l12](https://user-images.githubusercontent.com/58725663/71658908-3d750680-2d4e-11ea-8d5f-965ccdec342e.png)
+![plo1_ex2_l12](https://user-images.githubusercontent.com/58725663/71658909-3ea63380-2d4e-11ea-86fa-2d32b90aea17.png)
+![plot2_ex2_l12](https://user-images.githubusercontent.com/58725663/71658911-3fd76080-2d4e-11ea-9152-9d01a8fcec4a.png)
+![plot3_ex2_l12](https://user-images.githubusercontent.com/58725663/71658912-41088d80-2d4e-11ea-9e99-090617850562.png)
+![rain_prod_ex1_l12](https://user-images.githubusercontent.com/58725663/71658913-4239ba80-2d4e-11ea-8788-708d74eefd35.png)
