@@ -1,0 +1,5 @@
+![444](https://user-images.githubusercontent.com/58725663/71658845-1b7b8400-2d4e-11ea-8497-8565622dbf50.png)
+![032918_1248_KmeansClust2](https://user-images.githubusercontent.com/58725663/71658846-1cacb100-2d4e-11ea-987a-37da879c68ec.png)
+![cluster_age_spend_l11](https://user-images.githubusercontent.com/58725663/71658848-1dddde00-2d4e-11ea-8040-1064151c8ef1.png)
+![ggplot_cluster_a_l11](https://user-images.githubusercontent.com/58725663/71658867-2209fb80-2d4e-11ea-8c7c-fa80b2126650.png)
+![ggplot1_price-cluster_l11](https://user-images.githubusercontent.com/58725663/71658877-26361900-2d4e-11ea-863a-4bdc3b258dc5.png)
