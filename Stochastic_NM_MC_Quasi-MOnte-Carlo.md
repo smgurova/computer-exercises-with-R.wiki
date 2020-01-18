@@ -1,0 +1,5 @@
+![halton_2D](https://user-images.githubusercontent.com/58725663/72668919-768ec580-3a34-11ea-8306-92c540bef4ec.png)
+![vandercorpppput_seq](https://user-images.githubusercontent.com/58725663/72668920-7a224c80-3a34-11ea-9af8-7eed3805e31e.png)
+![torus_1D](https://user-images.githubusercontent.com/58725663/72668921-7abae300-3a34-11ea-8aa6-a2db9f97d9e5.png)
+![torus_2D](https://user-images.githubusercontent.com/58725663/72668922-7b537980-3a34-11ea-8e99-df5a4778ebad.png)
+![vandercorput_ver2](https://user-images.githubusercontent.com/58725663/72668923-7bec1000-3a34-11ea-82b8-961f028d5180.png)
