@@ -1,0 +1,7 @@
+![example_MC_plot](https://user-images.githubusercontent.com/58725663/72668882-054f1280-3a34-11ea-925e-c22d4cf43753.png)
+![area_circle](https://user-images.githubusercontent.com/58725663/72668883-084a0300-3a34-11ea-8530-cd8404833dd7.png)
+![var_red_ex1_plot2](https://user-images.githubusercontent.com/58725663/72668884-0f711100-3a34-11ea-8d33-a0308a228611.png)
+![var_reduc_ex1_plot1](https://user-images.githubusercontent.com/58725663/72668885-113ad480-3a34-11ea-8d4c-ef197d61bae9.png)
+![red_var_im_samp_ex2_3](https://user-images.githubusercontent.com/58725663/72668886-14ce5b80-3a34-11ea-98a0-bb0b67780b63.png)
+![var_red_impor_samlp_ex2_2](https://user-images.githubusercontent.com/58725663/72668887-15ff8880-3a34-11ea-87b8-3c24a9fec0cf.png)
+![var_red_import_samplex2](https://user-images.githubusercontent.com/58725663/72668889-1730b580-3a34-11ea-9f92-08c1b37cee8f.png)
